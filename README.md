@@ -221,7 +221,7 @@ The simulation results provide insights into the electrical performance of the s
 
 Full Model Diagram:
 
-[View System Model](results/system_smartgrid.pdf)
+[View System Model](Results/system_smartgrid.pdf)
 
 The system model illustrates the interconnection of PV generation, wind energy conversion, converters, control systems, and the grid.
 
@@ -231,7 +231,7 @@ The system model illustrates the interconnection of PV generation, wind energy c
 
 Result File:
 
-[View Three Phase Voltage and Current](results/3phase_v&I.pdf)
+[View Three Phase Voltage and Current](Results/3phase_v&I.pdf)
 
 ### Observations
 
@@ -249,7 +249,7 @@ The balanced three-phase signals confirm correct operation of the inverter and g
 
 Result File:
 
-[View RMS Values](results/rms_values.pdf)
+[View RMS Values](Results/rms_values.pdf)
 
 ### Observations
 
@@ -266,7 +266,7 @@ Small oscillations occur due to switching behavior of power electronic converter
 
 Result File:
 
-[View Rotor Speed](results/rotor_speed.pdf)
+[View Rotor Speed](Results/rotor_speed.pdf)
 
 ### Observations
 
@@ -284,7 +284,7 @@ The wind generator achieves steady-state operation quickly, indicating stable me
 
 Result File:
 
-[View PV Voltage](results/v_pv_array.pdf)
+[View PV Voltage](Results/v_pv_array.pdf)
 
 ### Observations
 
@@ -301,7 +301,7 @@ The PV system provides stable DC power to the converter.
 
 Result File:
 
-[View RMS Power](results/p_rms.pdf)
+[View RMS Power](Results/p_rms.pdf)
 
 ### Observations
 
@@ -318,7 +318,7 @@ The system successfully regulates power flow during operation.
 
 Result File:
 
-[View Power Supply](results/powersupply.pdf)
+[View Power Supply](Results/powersupply.pdf)
 
 ### Observations
 
